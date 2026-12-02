@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Лукман Детейл — PDR и детейлинг на Краснопутиловской, СПб</title>
+  <meta name="description" content="Удаление вмятин без покраски (PDR), оклейка плёнкой, полировка, керамика и химчистка авто в Санкт-Петербурге на Краснопутиловской ул., 46к7с4. Рейтинг 4.9 на Яндекс Картах." />
+  <meta name="theme-color" content="#0D0D0F" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Перейти к содержанию</a>
+
+  <header class="header">
+    <div class="wrap header__inner">
+      <a href="#top" class="brand" aria-label="Лукман Детейл">
+        <span class="brand__name">ЛУКМАН ДЕТЕЙЛ</span>
+        <span class="brand__city">СПб • Краснопутиловская</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги и цены</a>
+        <a href="#quiz">Калькулятор</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a href="#quiz" class="btn btn--primary btn--sm header__cta">Рассчитать −10%</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. HERO -->
+    <section id="top" class="hero" data-enter>
+      <div class="wrap hero__grid">
+        <div class="hero__main">
+          <p class="hero__eyebrow">Санкт-Петербург · Краснопутиловская ул., 46, корп. 7, стр. 4</p>
+          <h1 class="hero__title">
+            Удаление вмятин без покраски и детейлинг в родной краске
+          </h1>
+          <p class="hero__lead">
+            Выправляем вмятины по технологии PDR без шпаклёвки, защищаем кузов полиуретаном, восстанавливаем блеск ЛКП и делаем глубокую химчистку салона.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#quiz" class="btn btn--primary btn--lg">Рассчитать стоимость</a>
+            <a href="https://t.me/lukman_deteyl" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--lg">Написать в Telegram</a>
+          </div>
+        </div>
+
+        <aside class="hero__spec" aria-label="Факты о студии">
+          <div class="spec-row">
+            <span class="spec-row__label">Яндекс Карты</span>
+            <strong class="spec-row__value">4.9 <small>/ 5 · 22 отзыва</small></strong>
+          </div>
+          <div class="spec-row">
+            <span class="spec-row__label">Главный принцип</span>
+            <strong class="spec-row__value">100% заводское ЛКП</strong>
+          </div>
+          <div class="spec-row">
+            <span class="spec-row__label">Оценка по фото</span>
+            <strong class="spec-row__value">За 10 минут в Telegram</strong>
+          </div>
+          <div class="spec-row">
+            <span class="spec-row__label">Онлайн-запись</span>
+            <strong class="spec-row__value spec-row__value--accent">Скидка 10% на первый визит</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. УСЛУГИ И ПРАЙС (Ателье-таблица вместо шаблонных карточек) -->
+    <section id="services" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="section__title">Услуги и базовый прайс</h2>
+          <p class="section__note">Точную цену фиксируем до начала работ — без скрытых доплат при выдаче автомобиля.</p>
+        </div>
+
+        <div class="price-list">
+          <article class="price-row">
+            <div class="price-row__info">
+              <h3 class="price-row__title">Удаление вмятин без покраски (PDR)</h3>
+              <p class="price-row__desc">Убираем вмятины от парковки, града и мелких ДТП с полным сохранением заводского ЛКП. Толщиномер не покажет перекрас.</p>
+            </div>
+            <div class="price-row__meta">
+              <span class="price-row__time">от 1 часа</span>
+              <strong class="price-row__price">от 3 500 ₽</strong>
+            </div>
+            <div class="price-row__action">
+              <button type="button" class="btn btn--outline btn--sm js-pick-service" data-service="pdr">Рассчитать</button>
+            </div>
+          </article>
+
+          <article class="price-row">
+            <div class="price-row__info">
+              <h3 class="price-row__title">Оклейка плёнкой (PPF и винил)</h3>
+              <p class="price-row__desc">Полиуретановая защита зон риска или всего кузова от сколов и реагентов, антихром и виниловый стайлинг с подворотом краёв.</p>
+            </div>
+            <div class="price-row__meta">
+              <span class="price-row__time">от 1 дня</span>
+              <strong class="price-row__price">от 15 000 ₽</strong>
+            </div>
+            <div class="price-row__action">
+              <button type="button" class="btn btn--outline btn--sm js-pick-service" data-service="ppf">Рассчитать</button>
+            </div>
+          </article>
+
+          <article class="price-row">
+            <div class="price-row__info">
+              <h3 class="price-row__title">Полировка кузова и керамика</h3>
+              <p class="price-row__desc">Удаляем «паутинку», матовость и царапины, возвращаем глубину цвета и закрываем лак гидрофобным керамическим составом.</p>
+            </div>
+            <div class="price-row__meta">
+              <span class="price-row__time">1–2 дня</span>
+              <strong class="price-row__price">от 12 000 ₽</strong>
+            </div>
+            <div class="price-row__action">
+              <button type="button" class="btn btn--outline btn--sm js-pick-service" data-service="polish">Рассчитать</button>
+            </div>
+          </article>
+
+          <article class="price-row">
+            <div class="price-row__info">
+              <h3 class="price-row__title">Химчистка и уход за салоном</h3>
+              <p class="price-row__desc">Деликатная чистка кожи, алькантары, текстиля и пластика безопасными составами, удаление запахов и защитная пропитка.</p>
+            </div>
+            <div class="price-row__meta">
+              <span class="price-row__time">от 6 часов</span>
+              <strong class="price-row__price">от 8 000 ₽</strong>
+            </div>
+            <div class="price-row__action">
+              <button type="button" class="btn btn--outline btn--sm js-pick-service" data-service="interior">Рассчитать</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. КАЛЬКУЛЯТОР В 3 ШАГА -->
+    <section id="quiz" class="section section--tinted">
+      <div class="wrap">
+        <div class="quiz-shell">
+          <div class="quiz-shell__head">
+            <div>
+              <h2 class="section__title">Расчёт стоимости за 30 секунд</h2>
+              <p class="section__note">Выберите класс автомобиля и услугу — покажем ориентир с учётом скидки 10%.</p>
+            </div>
+            <div class="quiz-counter" id="quizCounter">01 / 03</div>
+          </div>
+
+          <div class="quiz-bar" aria-hidden="true">
+            <div class="quiz-bar__fill" id="quizProgressBar"></div>
+          </div>
+
+          <form id="quizForm" novalidate>
+            <!-- Шаг 1 -->
+            <div class="quiz-step is-active" data-step="1">
+              <h3 class="quiz-step__label">Шаг 1. Класс автомобиля</h3>
+              <div class="choice-grid">
+                <label class="choice">
+                  <input type="radio" name="carClass" value="sedan" checked />
+                  <span class="choice__box">
+                    <strong>Седан / Хэтчбек</strong>
+                    <span>Polo, Camry, BMW 3, Octavia</span>
+                  </span>
+                </label>
+
+                <label class="choice">
+                  <input type="radio" name="carClass" value="crossover" />
+                  <span class="choice__box">
+                    <strong>Кроссовер</strong>
+                    <span>Tiguan, RAV4, Monjaro, BMW X3</span>
+                  </span>
+                </label>
+
+                <label class="choice">
+                  <input type="radio" name="carClass" value="suv" />
+                  <span class="choice__box">
+                    <strong>Внедорожник / Минивэн</strong>
+                    <span>Land Cruiser, X5/X7, Cayenne</span>
+                  </span>
+                </label>
+              </div>
+
+              <div class="quiz-foot">
+                <button type="button" class="btn btn--primary btn--lg js-quiz-next">Выбрать услугу</button>
+              </div>
+            </div>
+
+            <!-- Шаг 2 -->
+            <div class="quiz-step" data-step="2">
+              <h3 class="quiz-step__label">Шаг 2. Интересующая услуга</h3>
+              <div class="choice-grid choice-grid--2">
+                <label class="choice">
+                  <input type="radio" name="service" value="pdr" checked />
+                  <span class="choice__box">
+                    <strong>Удаление вмятин (PDR)</strong>
+                    <span>от 3 500 ₽ · без покраски</span>
+                  </span>
+                </label>
+
+                <label class="choice">
+                  <input type="radio" name="service" value="ppf" />
+                  <span class="choice__box">
+                    <strong>Оклейка плёнкой</strong>
+                    <span>от 15 000 ₽ · PPF / винил</span>
+                  </span>
+                </label>
+
+                <label class="choice">
+                  <input type="radio" name="service" value="polish" />
+                  <span class="choice__box">
+                    <strong>Полировка и керамика</strong>
+                    <span>от 12 000 ₽ · глянец и защита</span>
+                  </span>
+                </label>
+
+                <label class="choice">
+                  <input type="radio" name="service" value="interior" />
+                  <span class="choice__box">
+                    <strong>Химчистка и уход</strong>
+                    <span>от 8 000 ₽ · полный салон</span>
+                  </span>
+                </label>
+              </div>
+
+              <div class="quiz-foot quiz-foot--split">
+                <button type="button" class="btn btn--outline js-quiz-prev">Назад</button>
+                <button type="button" class="btn btn--primary btn--lg js-quiz-next">Показать расчёт</button>
+              </div>
+            </div>
+
+            <!-- Шаг 3 -->
+            <div class="quiz-step" data-step="3">
+              <div class="estimate-strip">
+                <div>
+                  <span class="estimate-strip__label">Ориентировочно со скидкой 10%</span>
+                  <div class="estimate-strip__summary" id="quizEstimateSummary">Седан / Хэтчбек · Удаление вмятин (PDR)</div>
+                </div>
+                <strong class="estimate-strip__price" id="quizEstimatePrice">от 3 150 ₽</strong>
+              </div>
+
+              <h3 class="quiz-step__label">Шаг 3. Куда прислать точный расчёт?</h3>
+              <div class="field">
+                <label for="contactInput" class="sr-only">Телефон или @username в Telegram</label>
+                <input
+                  type="text"
+                  id="contactInput"
+                  name="contact"
+                  class="input"
+                  placeholder="+7 (999) 123-45-67 или @username в Telegram"
+                  autocomplete="tel"
+                  required
+                />
+                <span class="field__error" id="quizError" role="alert"></span>
+              </div>
+
+              <div class="quiz-foot quiz-foot--split">
+                <button type="button" class="btn btn--outline js-quiz-prev">Назад</button>
+                <button type="submit" class="btn btn--primary btn--lg">Получить расчёт (−10%)</button>
+              </div>
+            </div>
+
+            <!-- Успех -->
+            <div class="quiz-done" id="quizSuccess" hidden>
+              <h3>Расчёт готов, скидка 10% закреплена</h3>
+              <p id="quizSuccessText"></p>
+              <div class="quiz-done__actions">
+                <a href="https://t.me/lukman_deteyl" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg" id="quizTgLink">
+                  Отправить заявку в Telegram
+                </a>
+                <button type="button" class="btn btn--outline" id="quizResetBtn">Рассчитать заново</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. РЕПУТАЦИЯ И ОТЗЫВЫ (Асимметричная 2-колоночная сетка) -->
+    <section id="reviews" class="section">
+      <div class="wrap trust-layout">
+        <div class="trust-layout__side">
+          <div class="score-block">
+            <span class="score-block__num">4.9</span>
+            <div class="score-block__meta">
+              <strong>Яндекс Карты</strong>
+              <span>22 подтверждённых отзыва</span>
+            </div>
+          </div>
+
+          <ul class="principles">
+            <li>
+              <strong>Заводское ЛКП</strong>
+              <span>Выправляем вмятины без покраски и шпаклёвки.</span>
+            </li>
+            <li>
+              <strong>Прозрачная смета</strong>
+              <span>Озвучиваем стоимость до старта и не меняем её.</span>
+            </li>
+            <li>
+              <strong>Опытные мастера</strong>
+              <span>Профильный PDR-инструмент и сертифицированная химия.</span>
+            </li>
+            <li>
+              <strong>Фотоотчёт в мессенджер</strong>
+              <span>Показываем ключевые этапы работы над вашим авто.</span>
+            </li>
+          </ul>
+
+          <a
+            href="https://yandex.ru/maps/?text=%D0%9B%D1%83%D0%BA%D0%BC%D0%B0%D0%BD%20%D0%94%D0%B5%D1%82%D0%B5%D0%B9%D0%BB%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%BF%D1%83%D1%82%D0%B8%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2046"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+          >
+            Все отзывы на Яндекс Картах →
+          </a>
+        </div>
+
+        <div class="reviews-stack">
+          <article class="review">
+            <header class="review__head">
+              <strong>Алексей М.</strong>
+              <time>2 ноября · Яндекс Карты</time>
+            </header>
+            <p>Приезжал убрать неприятную вмятину на заднем крыле после парковки. Думал, придётся красить, но ребята вытянули всё идеально без покраски за пару часов. Следа вообще не осталось, цену назвали сразу и не меняли.</p>
+          </article>
+
+          <article class="review">
+            <header class="review__head">
+              <strong>Дмитрий К.</strong>
+              <time>Октябрь · Яндекс Карты</time>
+            </header>
+            <p>Делал полировку, керамику и оклейку зон риска плёнкой. Машина выглядит лучше, чем когда забирал из салона. Плёнка легла аккуратно с подворотами, мастера присылали фото в процессе.</p>
+          </article>
+
+          <article class="review">
+            <header class="review__head">
+              <strong>Екатерина С.</strong>
+              <time>Сентябрь · Яндекс Карты</time>
+            </header>
+            <p>Заезжала на полную химчистку светлого салона — убрали все пятна, освежили кожу и пластик, никаких резких запахов химии. Удобно расположены на Краснопутиловской.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. КОНТАКТЫ -->
+    <section id="contacts" class="section section--contacts">
+      <div class="wrap contacts-grid">
+        <div>
+          <h2 class="section__title">Контакты студии</h2>
+          <p class="contacts-address">Санкт-Петербург, Краснопутиловская ул., 46, корп. 7, стр. 4</p>
+          <p class="contacts-hours">Ежедневно с 10:00 до 21:00 · по предварительной записи</p>
+        </div>
+
+        <div class="contacts-right">
+          <a href="tel:+79990000000" class="contacts-phone">+7 (999) 000-00-00</a>
+          <div class="contacts-links">
+            <a href="https://t.me/lukman_deteyl" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Telegram</a>
+            <a href="https://wa.me/79990000000" target="_blank" rel="noopener noreferrer" class="btn btn--outline">WhatsApp</a>
+            <a href="https://yandex.ru/maps/?rtext=~59.8655,30.2890&rtt=auto" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Маршрут</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 «Лукман Детейл» · Санкт-Петербург</span>
+      <span>PDR · Оклейка плёнкой · Полировка · Химчистка</span>
+    </div>
+  </footer>
+
+  <!-- Минималистичная мобильная панель связи -->
+  <div class="mobile-bar" role="region" aria-label="Быстрая связь">
+    <a href="https://t.me/lukman_deteyl" target="_blank" rel="noopener noreferrer" class="mobile-bar__btn mobile-bar__btn--ghost">Telegram</a>
+    <a href="https://wa.me/79990000000" target="_blank" rel="noopener noreferrer" class="mobile-bar__btn mobile-bar__btn--ghost">WhatsApp</a>
+    <a href="#quiz" class="mobile-bar__btn mobile-bar__btn--accent">Расчёт −10%</a>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
